@@ -1,6 +1,13 @@
 
-<h2>ข้อมูลสาขาวิชา (Major)</h2>
+<section class="page-heading">
+    <div>
+        <p class="eyebrow">ACADEMIC DEPARTMENTS</p>
+        <h2>ข้อมูลสาขาวิชา</h2>
+        <p class="page-description">รายการแผนกวิชาที่เปิดสอน</p>
+    </div>
+</section>
 
+<div class="table-wrap">
 <table>
     <thead>
         <tr>
@@ -32,3 +39,4 @@
 
     </tbody>
 </table>
+</div>

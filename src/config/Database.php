@@ -1,19 +1,19 @@
-
 <?php
 
 class Databases {
 
-    private string $host = "127.0.0.1";
     private string $dbname = "studentdb";
     private string $username = "root";
     private string $password = "1234";
 
     public function connect(): PDO {
+        $host = getenv('DB_HOST') ?: 'localhost';
+        $port = getenv('DB_PORT') ?: '3307';
 
         try {
 
             $conn = new PDO(
-                "mysql:host={$this->host};port=3307;dbname={$this->dbname};charset=utf8mb4",
+                "mysql:host={$host};port={$port};dbname={$this->dbname};charset=utf8mb4",
                 $this->username,
                 $this->password
             );
